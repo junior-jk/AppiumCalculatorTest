@@ -1,0 +1,4 @@
+funcao,entrada,esperado_em_graus
+arcsin,0.5,30
+arccos,0.5,60
+arctan,1,45
